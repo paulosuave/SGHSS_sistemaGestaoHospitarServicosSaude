@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>usuario_exames</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <!-- Coluna esquerda -->
+        <div class="menu_esquerdo">
+            <h2>VIDA PLUS</h2>
+
+            <div class="usuario-logado">
+                <span class="icone"></span>
+                <span>USUÁRIO LOGADO</span>
+            </div>
+
+            <nav class="menu-botoes">
+                <a href="usuario_agenda.html" class="btn1">Minha Agenda</a>
+                <a href="usuario_historico.html" class="btn1">Histórico Clínico</a>
+                <a href="#" style="color:red; background: white;" class="btn1">Meus Exames</a>
+                <a href="usuario_prescricoes.html" class="btn1">Prescrições</a>
+                <a href="usuario_teleconsulta.html" class="btn1">Tele consulta</a>
+            </nav>
+        </div>
+
+        <!-- Coluna direita -->
+        <div class="conteudo">
+            <!-- Título principal -->
+            <h2 class="titulo-principal">📅 Exames</h2>
+
+            <!-- Seção Consultas Marcadas -->
+            <h3>Exames Marcados</h3>
+            <div class="caixas">
+                <div class="caixa">
+                    <p><strong><img src="img/exames.png"
+                                style="width:30px; height:20px; vertical-align:middle; margin-right:2px;"> Hemograma
+                            Completo</strong></p>
+                    <p>Solicitado em 15/07/2025</p>
+                    <div class="acoes">
+                        <button>Ver detalhes</button>
+                        <button class="cancelar">Cancelar</button>
+                    </div>
+                    <p class="msg-cancelado" style="display:none;"></p>
+                </div>
+
+                <div class="caixa">
+                    <p><strong><img src="img/exames.png"
+                                style="width:30px; height:20px; vertical-align:middle; margin-right:2px;">Eletrocardiograma
+                        </strong></p>
+                    <p>Solicitado em 20/07/2025</p>
+                    <div class="acoes">
+                        <button>Ver detalhes</button>
+                        <button class="cancelar">Cancelar</button>
+                    </div>
+                    <p class="msg-cancelado" style="display:none;"></p>
+                </div>
+
+                <div class="caixa">
+                    <p><strong><img src="img/exames.png"
+                                style="width:30px; height:20px; vertical-align:middle; margin-right:2px;">Glicemia</strong>
+                    </p>
+                    <p>Cardiologista - 20/12/2025</p>
+                    <div class="acoes">
+                        <button>Ver detalhes</button>
+                        <button class="cancelar">Cancelar</button>
+                    </div>
+                    <p class="msg-cancelado" style="display:none;"></p>
+                </div>
+
+            </div>
+            <div class="ver-mais-container">
+                <a href="#" class="ver-mais">Ver mais</a>
+            </div>
+            <!-- Exames Realizadas -->
+            <h3>Exames Realizados</h3>
+            <div class="caixas">
+                <div class="caixa">
+                    <p><strong><img src="img/exames.png"
+                                style="width:30px; height:20px; vertical-align:middle; margin-right:2px;">Glicemia</strong>
+                    </p>
+                    <p>Realizado em 10/02/2025</p>
+                    <div class="acoes">
+                        <button>Download</button>
+                    </div>
+                </div>
+
+                <div class="caixa">
+                    <p><strong><img src="img/exames.png"
+                                style="width:30px; height:20px; vertical-align:middle; margin-right:2px;"> Ressonância
+                            Joelho </strong></p>
+                    <p>Realizado em 05/04/2025</p>
+                    <div class="acoes">
+                        <button>Download</button>
+                    </div>
+                </div>
+
+                <div class="caixa">
+                    <p><strong><img src="img/exames.png"
+                                style="width:30px; height:20px; vertical-align:middle; margin-right:2px;">Eletrocardiograma</strong>
+                    </p>
+                    <p>Cardiologista - 05/06/2025</p>
+                    <div class="acoes">
+                        <button>Download</button>
+                    </div>
+                </div>
+
+            </div>
+            <div class="ver-mais-container">
+                <a href="#" class="ver-mais">Ver mais</a>
+            </div>
+            <!-- Seção Novo Agendamento -->
+            <section>
+                <h3>Agendar novo Exame</h3>
+                <br>
+                <form class="agenda-form" id="agendaForm">
+                    <div class="form-group">
+                        <label for="data">Data</label>
+                        <input type="date" id="data" name="data" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="localizacao">Localização</label>
+                        <select id="localizacao" name="localizacao" required>
+                            <option value="">Selecione</option>
+                            <option value="Clinica 1">Clinica 1</option>
+                            <option value="Clinica 2">Clinica 2</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="hora">Hora</label>
+                        <select id="hora" name="hora" required>
+                            <option value="">Selecione</option>
+                            <option value="08:00">08:00</option>
+                            <option value="10:00">10:00</option>
+                            <option value="11:30">11:30</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="tipo">Tipo</label>
+                        <select id="tipo" name="tipo" required>
+                            <option value="">Selecione</option>
+                            <option value="laboratoriais">Laboratoriais</option>
+                            <option value="imagem">Imagem</option>
+                            <option value="procedimento">Procedimento</option>
+                        </select>
+
+                        <div class="video-usuario2">
+                            <span class="status">Carregando...</span>
+                        </div>
+
+                    </div>
+                    <br>
+                    <div class="form-actions">
+                        <a href="#" id="notificar" class="btn2 checkbox">
+                            <span class="box"></span> Notificar
+                        </a>
+                        <a href="usuario_teleconsulta_entrar.html" class="btn">Voltar</a>
+                        <button type="submit" class="btn">Confirmar</button>
+                    </div>
+                    <p id="error-message" style="display:none; padding:10px; border-radius:6px;"></p>
+                </form>
+            </section>
+
+            <script>
+                const notificar = document.getElementById("notificar");
+                notificar.addEventListener("click", function (e) {
+                    e.preventDefault();
+                    this.classList.toggle("checked");
+                });
+
+                // validação
+                const form = document.getElementById("agendaForm");
+                const errorMessage = document.getElementById("error-message");
+
+                form.addEventListener("submit", function (e) {
+                    e.preventDefault();
+
+                    const data = document.getElementById("data").value;
+                    const localizacao = document.getElementById("localizacao").value;
+                    const hora = document.getElementById("hora").value;
+                    const tipo = document.getElementById("tipo").value;
+
+                    if (!data || !localizacao || !hora || !tipo) {
+                        errorMessage.textContent = "⚠️ Preencha todos os campos obrigatórios.";
+                        errorMessage.style.display = "block";
+                        errorMessage.style.background = "#f8d7da";
+                        errorMessage.style.color = "#842029";
+                        errorMessage.style.border = "1px solid #f5c2c7";
+                        return;
+                    }
+
+                    // mostra mensagem de sucesso
+                    errorMessage.style.display = "block";
+                    errorMessage.style.background = "#e7f3ff";
+                    errorMessage.style.color = "#084298";
+                    errorMessage.style.border = "1px solid #b6d4fe";
+                    errorMessage.textContent = "✅ Exame marcado com sucesso!";
+                });
+
+                // BTN "Cancelar"
+                const cancelarBtns = document.querySelectorAll(".cancelar");
+
+                cancelarBtns.forEach(btn => {
+                    btn.addEventListener("click", function () {
+                        // pega a caixa pai
+                        const caixa = this.closest(".caixa");
+                        const msg = caixa.querySelector(".msg-cancelado");
+
+                        // mostra a mensagem
+                        msg.textContent = "❌ Exame cancelado com sucesso!";
+                        msg.style.display = "block";
+                        msg.style.background = "#f8d7da";   // fundo vermelho claro
+                        msg.style.color = "#842029";        // texto vermelho escuro
+                        msg.style.border = "1px solid #f5c2c7";
+                        msg.style.padding = "10px";
+                        msg.style.marginTop = "10px";
+                        msg.style.borderRadius = "6px";
+
+
+                        //  esconder a mensagem depois de 3 segundos
+                        setTimeout(() => {
+                            msg.style.display = "none";
+                        }, 3000);
+                    });
+                });
+
+
+            </script>
+
+</body>
+
+</html>

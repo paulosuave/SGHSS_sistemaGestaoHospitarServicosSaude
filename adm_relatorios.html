@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>adm_relatorios</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <!-- Coluna esquerda -->
+        <div class="menu_esquerdo">
+            <h2>VIDA PLUS</h2>
+
+            <div class="usuario-logado">
+                <span class="icone"></span>
+                <h4>ADMINISTRADOR </h4>
+                <h4>HOSPITALAR LOGADO</h4>
+            </div>
+
+            <nav class="menu-botoes">
+                <a href="adm_cadastros.html" class="btn1">Cadastros</a>
+                <a href="adm_relatorios.html" style="color:red; background: white;" class="btn1">Relatórios</a>
+                <a href="adm_leitos.html" class="btn1">Leitos</a>
+                <a href="adm_suprimentos.html" class="btn1">Suprimentos</a>
+        </div>
+
+        <!-- Coluna direita -->
+        <div class="conteudo">
+            <!-- Título principal -->
+            <h2 class="titulo-principal">Relatórios</h2>
+
+
+            <div class="caixas1">
+                <div class="caixa1">
+                    <h6><strong>Receita Mensal</strong></h6>
+                    <h5>R$ 3.500</h5>
+                </div>
+
+                <div class="caixa1">
+                    <h6><strong>Atendimento</strong></h6>
+                    <h5>980</h5>
+                </div>
+
+                <div class="caixa1">
+                    <h6><strong>Eficiência</strong></h6>
+                    <h5>85%</h5>
+                </div>
+
+            </div>
+            <div class="ver-mais-container">
+                <a href="#" class="ver-mais1">Ver mais</a>
+            </div>
+            <!-- Seção Historico -->
+            <h3>Relatórios Financeiros</h3>
+            <br>
+            <div class="caixas">
+                <div class="caixa">
+                    <h6><strong>Relatórios Receitas</strong></h6>
+                    <p>Análise Detalhada</p>
+                    <div class="acoes">
+                        <button class="cancelar">Gerar Relatorio</button>
+                    </div>
+                    <p class="msg-cancelado" style="display:none;"></p>
+                </div>
+
+                <div class="caixa">
+                    <h6><strong>Relatórios Custos</strong></h6>
+                    <p>Análise Detalhada</p>
+                    <div class="acoes">
+                        <button class="cancelar">Gerar Relatorio</button>
+                    </div>
+                    <p class="msg-cancelado" style="display:none;"></p>
+                </div>
+
+                <div class="caixa">
+                    <h6><strong>Fluxo de Caixa</strong></h6>
+                    <p>Análise Detalhada</p>
+                    <div class="acoes">
+                        <button class="cancelar">Gerar Relatorio</button>
+                    </div>
+                    <p class="msg-cancelado" style="display:none;"></p>
+                </div>
+
+            </div>
+            <div class="ver-mais-container">
+                <a href="#" class="ver-mais">Ver mais</a>
+            </div>
+
+
+            <h3>Relatórios Operacionais</h3>
+            <br>
+            <div class="caixas">
+                <div class="caixa">
+                    <h6><strong>Ocupação de Leitos</strong></h6>
+                    <p>Análise Detalhada</p>
+                    <div class="acoes">
+                        <button class="cancelar">Gerar Relatorio</button>
+                    </div>
+                    <p class="msg-cancelado" style="display:none;"></p>
+                </div>
+
+                <div class="caixa">
+                    <h6><strong>Agendamentos</strong></h6>
+                    <p>Análise Detalhada</p>
+                    <div class="acoes">
+                        <button class="cancelar">Gerar Relatorio</button>
+                    </div>
+                    <p class="msg-cancelado" style="display:none;"></p>
+                </div>
+
+                <div class="caixa">
+                    <h6><strong>Tempo Atendimento</strong></h6>
+                    <p>Análise Detalhada</p>
+                    <div class="acoes">
+                        <button class="cancelar">Gerar Relatorio</button>
+                    </div>
+                    <p class="msg-cancelado" style="display:none;"></p>
+                </div>
+            </div>
+            <div class="ver-mais-container">
+                <a href="#" class="ver-mais">Ver mais</a>
+            </div>
+            <br><br>
+            <div class="form-actions">
+                <a href="index.html" class="btn">Voltar</a>
+            </div>
+
+        </div>
+        <script>
+            // BTN "Cancelar"
+            const cancelarBtns = document.querySelectorAll(".cancelar");
+
+            cancelarBtns.forEach(btn => {
+                btn.addEventListener("click", function () {
+                    // pega a caixa pai
+                    const caixa = this.closest(".caixa");
+                    const msg = caixa.querySelector(".msg-cancelado");
+
+                    // mostra a mensagem
+                    msg.textContent = " ⚠️ Relatório Gerado e enviado a Impressora";
+                    msg.style.display = "block";
+                    msg.style.background = "#fff3cd"; // fundo amarelo claro
+                    msg.style.color = "#664d03"; // texto amarelo escuro
+                    msg.style.border = "1px solid #ffecb5"; // borda amarela
+                    msg.style.padding = "10px";
+                    msg.style.marginTop = "10px";
+                    msg.style.borderRadius = "6px";
+
+
+                    //  esconder a mensagem depois de 3 segundos
+                    setTimeout(() => {
+                        msg.style.display = "none";
+                    }, 3000);
+                });
+            });
+        </script>
+</body>
+
+</html>

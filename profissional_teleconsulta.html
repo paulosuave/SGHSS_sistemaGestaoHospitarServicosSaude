@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>profissional_teleconsulta</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <!-- Coluna esquerda -->
+        <div class="menu_esquerdo">
+            <h2>VIDA PLUS</h2>
+
+            <div class="usuario-logado">
+                <span class="icone"></span>
+                <h4>PROFISSIONAL</h4>
+                <h4>DE SAÚDE LOGADO</h4>
+            </div>
+
+            <nav class="menu-botoes">
+                <a href="profissional_agenda.html" class="btn1">Minha Agenda</a>
+                <a href="profissional_prontuarios.html" class="btn1">Prontuários</a>
+                <a href="profissional_receitas.html" class="btn1">Receitas</a>
+                <a href="profissional_pacientes.html" class="btn1">Pacientes</a>
+                <a href="profissional_teleconsulta.html" style="color:red; background: white;"
+                    class="btn1">Teleconsulta</a>
+            </nav>
+        </div>
+
+        <!-- Coluna direita -->
+        <div class="conteudo">
+            <!-- Título principal -->
+            <h2 class="titulo-principal">Teleconsultas</h2>
+
+            <!-- Seção Prescrições Marcadas -->
+            <h3>Teleconsultas Marcadas</h3>
+            <br>
+            <div class="caixas">
+                <div class="caixa">
+                    <p><strong><img src="img/telecons.png"
+                                style="width:30px; height:20px; vertical-align:middle; margin-right:2px;"> André
+                            Luis</strong></p>
+                    <p>Primeira Consulta 14/08/2025 - 16:00hs</p>
+                    <div class="acoes">
+                        <a href="profissional_teleconsulta_entrar.html" class="btn-entrar3">Entrar Teleconsulta</a>
+                         <a href="profissional_prontuarios_editar.html" class="btn-entrar3">Prontuário</a>
+                    </div>
+                </div>
+
+                <div class="caixa">
+                    <p><strong><img src="img/telecons.png"
+                                style="width:30px; height:20px; vertical-align:middle; margin-right:2px;">Carlos Mendes
+                        </strong></p>
+                    <p>Retorno 14/08/2025 - 13:00hs</p>
+                    <div class="acoes">
+                        <a href="profissional_teleconsulta_entrar.html" class="btn-entrar3">Entrar Teleconsulta</a>
+                         <a href="profissional_prontuarios_editar.html" class="btn-entrar3">Prontuário</a>
+                    </div>
+                </div>
+
+                <div class="caixa">
+                    <p><strong><img src="img/telecons.png"
+                                style="width:30px; height:20px; vertical-align:middle; margin-right:2px;">Rosane
+                            Alves</strong>
+                    </p>
+                    <p>Retorno 10/08/2025 - 10:00hs</p>
+                    <div class="acoes">
+                       <a href="profissional_teleconsulta_entrar.html" class="btn-entrar3">Entrar Teleconsulta</a>
+                         <a href="profissional_prontuarios_editar.html" class="btn-entrar3">Prontuário</a>
+                    </div>
+                </div>
+
+            </div>
+            <div class="ver-mais-container">
+                <a href="#" class="ver-mais">Ver mais</a>
+            </div>
+            <!-- Seção Historico -->
+            <h3>Consultas Realizadas</h3>
+            <br>
+            <div class="caixas">
+                <div class="caixa">
+                    <p><strong><img src="img/telecons.png"
+                                style="width:30px; height:20px; vertical-align:middle; margin-right:2px;">Paulo
+                            Germano</strong>
+                    </p>
+                    <p>Realizada em 10/02/2025 - Duração 30m.</p>
+                    <div class="acoes">
+                         <a href="profissional_prontuarios_editar.html" class="btn-entrar3">Prontuário</a>
+                    </div>
+                </div>
+
+                <div class="caixa">
+                    <p><strong><img src="img/telecons.png"
+                                style="width:30px; height:20px; vertical-align:middle; margin-right:2px;">Rosane
+                            Alves</strong>
+                    </p>
+                    <p>Realizada em 05/01/2025 - Duração 50m.</p>
+                    <div class="acoes">
+                        <a href="profissional_prontuarios_editar.html" class="btn-entrar3">Prontuário</a>
+                    </div>
+                </div>
+
+                <div class="caixa">
+                    <p><strong><img src="img/telecons.png"
+                                style="width:30px; height:20px; vertical-align:middle; margin-right:2px;">Carlos
+                            Mendes</strong>
+                    </p>
+                    <p>Realizada em 30/01/2025 - Duração 30m.</p>
+                    <div class="acoes">
+                       <a href="profissional_prontuarios_editar.html" class="btn-entrar3">Prontuário</a>
+                    </div>
+                </div>
+
+            </div>
+            <div class="ver-mais-container">
+                <a href="#" class="ver-mais">Ver mais</a>
+            </div>
+            <!-- Seção Novo Agendamento -->
+            <section>
+  <h3>Agendar Nova Teleconsulta</h3>
+  <br>
+  <form id="agenda-form1" class="agenda-form1">
+    <div class="form-group1">
+      <label>Paciente</label>
+      <input type="text" id="paciente" name="paciente" placeholder="Digite o Paciente" required minlength="3">
+    </div>
+    <div class="form-group1">
+      <label>Motivo da Consulta</label>
+      <textarea id="motivo" name="motivo" required></textarea>
+    </div>
+    <div class="form-group1">
+      <label>Data da Consulta</label>
+      <input type="date" id="dataConsulta" name="dataConsulta" required>
+    </div>
+    <div class="form-group1">
+      <label>Horário da Consulta</label>
+      <select id="horario" name="horario" required>
+        <option value="">Selecione</option>
+        <option value="13:00">13:00</option>
+        <option value="14:30">14:30</option>
+        <option value="16:30">16:30</option>
+      </select>
+    </div>
+    <div class="form-actions">
+      <a href="index.html" class="btn">Voltar</a>
+      <button type="submit" class="btn">Confirmar</button>
+    </div>
+  </form>
+  <p id="mensagemConfirmacao" style="color: blue; display: none; margin-top: 15px;"> ✅ Teleconsulta agendada com sucesso! </p>
+</section>
+
+<script>
+  document.getElementById("agenda-form1").addEventListener("submit", function (event) {
+    event.preventDefault();
+    if (this.checkValidity()) {
+      document.getElementById("mensagemConfirmacao").style.display = "block";
+    } else {
+      // Opcional: mostrar mensagem de erro se o formulário não for válido
+      alert("Por favor, preencha todos os campos obrigatórios.");
+    }
+  });
+</script>

@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>profissional_receitas</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <!-- Coluna esquerda -->
+        <div class="menu_esquerdo">
+            <h2>VIDA PLUS</h2>
+
+            <div class="usuario-logado">
+                <span class="icone"></span>
+                <h4>PROFISSIONAL</h4>
+                <h4>DE SAÚDE LOGADO</h4>
+            </div>
+
+            <nav class="menu-botoes">
+                <a href="profissional_agenda.html" class="btn1">Minha Agenda</a>
+                <a href="profissional_prontuarios.html" class="btn1">Prontuários</a>
+                <a href="profissional_receitas.html" style="color:red; background: white;" class="btn1">Receitas</a>
+                <a href="profissional_pacientes.html" class="btn1">Pacientes</a>
+                <a href="profissional_teleconsulta.html" class="btn1">Teleconsulta</a>
+            </nav>
+        </div>
+
+        <!-- Coluna direita -->
+        <div class="conteudo">
+            <!-- Título principal -->
+            <h2 class="titulo-principal">Receitas Digitais</h2>
+
+            <!-- Seção Prescrições Marcadas -->
+            <h3>Receitas Recentes</h3>
+            <div class="caixas">
+                <div class="caixa">
+                    <p><strong><img src="img/presc.png"
+                                style="width:30px; height:20px; vertical-align:middle; margin-right:2px;"> João
+                            Silva</strong></p>
+                    <p>Losartana 100mb</p>
+                    <p>Emitida em 20/08/2025</p>
+                    <div class="acoes">
+                        <button class="cancelar">Reenviar ao Paciente</button>
+                    </div>
+                    <p class="msg-cancelado" style="display:none;"></p>
+                </div>
+
+                <div class="caixa">
+                    <p><strong><img src="img/presc.png"
+                                style="width:30px; height:20px; vertical-align:middle; margin-right:2px;">Maria Dolores
+                        </strong></p>
+                    <p>Metformina 50mg</p>
+                    <p>Emitida em 25/09/2025</p>
+                    <div class="acoes">
+                        <button class="cancelar">Reenviar ao Paciente</button>
+                    </div>
+                    <p class="msg-cancelado" style="display:none;"></p>
+                </div>
+
+                <div class="caixa">
+                    <p><strong><img src="img/presc.png"
+                                style="width:30px; height:20px; vertical-align:middle; margin-right:2px;">Rosane
+                            Alves</strong>
+                    </p>
+                    <p>Dipirona</p>
+                    <p>Emitida em 02/09/2025</p>
+                    <div class="acoes">
+                        <button class="cancelar">Reenviar ao Paciente</button>
+                    </div>
+                    <p class="msg-cancelado" style="display:none;"></p>
+                </div>
+
+            </div>
+            <div class="ver-mais-container">
+                <a href="#" class="ver-mais">Ver mais</a>
+            </div>
+            <!-- Seção Historico -->
+            <h3>Histórico de Receitas</h3>
+            <div class="caixas">
+                <div class="caixa">
+                    <p><strong><img src="img/presc.png"
+                                style="width:30px; height:20px; vertical-align:middle; margin-right:2px;">Maria
+                            Silva</strong>
+                    </p>
+                    <p>Dipirona</p>
+                    <p>Emitida em 02/01/2025</p>
+                    <div class="acoes">
+                        <button class="cancelar">Reenviar ao Paciente</button>
+                    </div>
+                    <p class="msg-cancelado" style="display:none;"></p>
+                </div>
+
+                <div class="caixa">
+                    <p><strong><img src="img/presc.png"
+                                style="width:30px; height:20px; vertical-align:middle; margin-right:2px;">Rosane
+                            Alves</strong>
+                    </p>
+                    <p>Losartana 100mg</p>
+                    <p>Emitida em 07/02/2025</p>
+                    <div class="acoes">
+                        <button class="cancelar">Reenviar ao Paciente</button>
+                    </div>
+                    <p class="msg-cancelado" style="display:none;"></p>
+                </div>
+
+                <div class="caixa">
+                    <p><strong><img src="img/presc.png"
+                                style="width:30px; height:20px; vertical-align:middle; margin-right:2px;">Paulo
+                            Germano</strong>
+                    </p>
+                    <p>Amoxilina 500mg</p>
+                    <p>Emitida em 15/03/2025</p>
+                    <div class="acoes">
+                        <button class="cancelar">Reenviar ao Paciente</button>
+                    </div>
+                    <p class="msg-cancelado" style="display:none;"></p>
+                </div>
+                <div class="video-usuario2">
+                    <span class="status">Carregando...</span>
+                </div>
+
+            </div>
+            <div class="ver-mais-container">
+                <a href="#" class="ver-mais">Ver mais</a>
+            </div>
+            <!-- Seção Novo Agendamento -->
+            <section>
+                <h3>Emitir Receita</h3>
+                <br>
+                <form id="agenda-form1" class="agenda-form1">
+                    <div class="form-group1">
+                        <label>Paciente</label>
+                        <input type="text" id="paciente" name="paciente" placeholder="Digite o Paciente" required
+                            minlength="3">
+                    </div>
+                    <div class="form-group1">
+                        <label for="observacoes">Observações</label>
+                        <textarea id="observacoes" name="observacoes" required></textarea>
+                    </div>
+                    <div class="form-group1">
+                        <label>Medicamento</label>
+                        <input type="text" id="medicamento" name="medicamento" placeholder="Digite o Medicamento"
+                            required minlength="3">
+                    </div>
+                    <div class="form-actions">
+                        <a href="profissional_teleconsulta_entrar.html" class="btn">Voltar</a>
+                        <button type="submit" class="btn">Confirmar</button>
+                    </div>
+                </form>
+                <p id="mensagemConfirmacao" style="color: blue; display: none; margin-top: 15px;"> ✅ Receita Emitida e
+                    enviada ao Paciente com sucesso! </p>
+            </section>
+
+            <script>
+                document.getElementById("agenda-form1").addEventListener("submit", function (event) {
+                    event.preventDefault();
+                    if (this.checkValidity()) {
+                        document.getElementById("mensagemConfirmacao").style.display = "block";
+                    } else {
+                        // Opcional: mostrar mensagem de erro se o formulário não for válido
+                        alert("Por favor, preencha todos os campos obrigatórios.");
+                    }
+                });
+
+
+
+
+                // BTN "Cancelar"
+                const cancelarBtns = document.querySelectorAll(".cancelar");
+
+                cancelarBtns.forEach(btn => {
+                    btn.addEventListener("click", function () {
+                        const caixa = this.closest(".caixa");
+                        const msg = caixa.querySelector(".msg-cancelado");
+
+                        // mensagem personalizada
+                        msg.textContent = "⚠️ Receita Reenviada com Sucesso!";
+                        msg.style.display = "block";
+                        msg.style.background = "#fff3cd";   // fundo amarelo claro (aviso)
+                        msg.style.color = "#664d03";        // texto marrom escuro
+                        msg.style.border = "1px solid #ffeeba";
+                        msg.style.padding = "10px";
+                        msg.style.marginTop = "10px";
+                        msg.style.borderRadius = "6px";
+
+                        // esconder depois de 3 segundos
+                        setTimeout(() => {
+                            msg.style.display = "none";
+                        }, 3000);
+                    });
+                });
+
+
+
+            </script>

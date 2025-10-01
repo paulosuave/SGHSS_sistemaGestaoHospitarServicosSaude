@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>usuario_teleconsulta</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <!-- Coluna esquerda -->
+        <div class="menu_esquerdo">
+            <h2>VIDA PLUS</h2>
+
+            <div class="usuario-logado">
+                <span class="icone"></span>
+                <span>USUÁRIO LOGADO</span>
+            </div>
+
+            <nav class="menu-botoes">
+                <a href="usuario_agenda.html" class="btn1">Minha Agenda</a>
+                <a href="usuario_historico.html" class="btn1">Histórico Clínico</a>
+                <a href="usuario_exames.html" class="btn1">Meus Exames</a>
+                <a href="usuario_prescricoes.html" class="btn1">Prescrições</a>
+                <a href="#" style="color:red; background: white;" class="btn1">Teleconsulta</a>
+            </nav>
+        </div>
+
+        <!-- Coluna direita -->
+        <div class="conteudo">
+            <!-- Título principal -->
+            <h2 class="titulo-principal">📅 Minhas Teleconsultas</h2>
+
+            <!-- Seção Consultas Marcadas -->
+            <h3>Consultas Marcadas</h3>
+            <div class="caixas">
+                <div class="caixa">
+                    <p><strong><img src="img/telecons.png"
+                                style="width:30px; height:20px; vertical-align:middle; margin-right:2px;"> Dr. André
+                            Luis</strong></p>
+                    <p>Clinico Geral - 15/03/2026</p>
+                    <div class="acoes">
+                        <a href="usuario_teleconsulta_entrar.html" class="btn-entrar3">Entrar Teleconsulta</a>
+                        <button class="cancelar">Cancelar</button>
+                    </div>
+                    <p class="msg-cancelado" style="display:none;"></p>
+                </div>
+
+                <div class="caixa">
+                    <p><strong><img src="img/telecons.png"
+                                style="width:30px; height:20px; vertical-align:middle; margin-right:2px;">Dr. Carlos
+                            Mendes </strong></p>
+                    <p>Cardiologista - 20/12/2025</p>
+                    <div class="acoes">
+                        <a href="usuario_teleconsulta_entrar.html" class="btn-entrar3">Entrar Teleconsulta</a>
+                        <button class="cancelar">Cancelar</button>
+                    </div>
+                    <p class="msg-cancelado" style="display:none;"></p>
+                </div>
+
+                <div class="caixa">
+                    <p><strong><img src="img/telecons.png"
+                                style="width:30px; height:20px; vertical-align:middle; margin-right:2px;">Dr Paulo
+                            Germano</strong></p>
+                    <p>Nutricionista - 20/12/2025</p>
+                    <div class="acoes">
+                        <a href="usuario_teleconsulta_entrar.html" class="btn-entrar3">Entrar Teleconsulta</a>
+                        <button class="cancelar">Cancelar</button>
+                    </div>
+                    <p class="msg-cancelado" style="display:none;"></p>
+                </div>
+
+            </div>
+            <div class="ver-mais-container">
+                <a href="#" class="ver-mais">Ver mais</a>
+            </div>
+            <!-- Seção Consultas Realizadas -->
+            <h3>Consultas Realizadas</h3>
+            <div class="caixas">
+                <div class="caixa">
+                    <p><strong><img src="img/telecons.png"
+                                style="width:30px; height:20px; vertical-align:middle; margin-right:2px;">Dr Paulo
+                            Germano</strong></p>
+                    <p>Nutricionista - 10/02/2025</p>
+                    <div class="acoes">
+                        <a href="usuario_historico.html" class="btn-entrar3">Prontuário</a>
+                    </div>
+                </div>
+
+                <div class="caixa">
+                    <p><strong><img src="img/telecons.png"
+                                style="width:30px; height:20px; vertical-align:middle; margin-right:2px;"> Dra. Maria
+                            Luiza </strong></p>
+                    <p>Clinico Geral - 05/04/2025</p>
+                    <div class="acoes">
+                        <a href="usuario_historico.html" class="btn-entrar3">Prontuário</a>
+                    </div>
+                </div>
+
+                <div class="caixa">
+                    <p><strong><img src="img/telecons.png"
+                                style="width:30px; height:20px; vertical-align:middle; margin-right:2px;">Dr. Carlos
+                            Mendes</strong></p>
+                    <p>Cardiologista - 05/06/2025</p>
+                    <div class="acoes">
+                        <a href="usuario_historico.html" class="btn-entrar3">Prontuário</a>
+                    </div>
+                </div>
+
+            </div>
+            <div class="ver-mais-container">
+                <a href="#" class="ver-mais">Ver mais</a>
+            </div>
+            <!-- Seção Novo Agendamento -->
+            <section>
+                <h3>Agendar Nova Teleconsulta</h3>
+                <br>
+                <form class="agenda-form" id="teleconsultaForm">
+                    <div class="form-group">
+                        <label for="data">Data</label>
+                        <input type="date" id="data" name="data" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="especialidade">Especialidade</label>
+                        <select id="especialidade" name="especialidade" required>
+                            <option value="">Selecione</option>
+                            <option value="Cardiologista">Clínica 1</option>
+                            <option value="Clinico Geral">Clínica 2</option>
+                            <option value="Nutricionista">Clínica 3</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="hora">Hora</label>
+                        <select id="hora" name="hora" required>
+                            <option value="">Selecione</option>
+                            <option value="08:00">08:00</option>
+                            <option value="10:00">10:00</option>
+                            <option value="11:30">11:30</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="profissional">Profissional</label>
+                        <select id="profissional" name="profissional" required>
+                            <option value="">Selecione</option>
+                            <option value="Dr. João Silva">Dr. João Silva</option>
+                            <option value="Dra. Fernanda Souza">Dra. Fernanda Souza</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="local">Local</label>
+                        <select id="local" name="local" required>
+                            <option value="">Selecione</option>
+                            <option value="Online">Online</option>
+                            <option value="Clínica Central">Clínica Central</option>
+                        </select>
+                    </div>
+
+                    <div class="form-actions">
+                        <a href="#" id="notificar" class="btn2 checkbox">
+                            <span class="box"></span> Notificar
+                        </a>
+                        <a href="index.html" class="btn">Voltar</a>
+                        <button type="submit" class="btn">Confirmar</button>
+                    </div>
+
+                    <!-- mensagem de erro/sucesso -->
+                    <p id="msg-teleconsulta" style="display:none; padding:10px; border-radius:6px;"></p>
+                </form>
+            </section>
+
+            <script>
+                // Botão notificar
+                const notificar = document.getElementById("notificar");
+                notificar.addEventListener("click", function (e) {
+                    e.preventDefault();
+                    this.classList.toggle("checked");
+                });
+
+                // Validação do formulário
+                const form = document.getElementById("teleconsultaForm");
+                const msg = document.getElementById("msg-teleconsulta");
+
+                form.addEventListener("submit", function (e) {
+                    e.preventDefault();
+
+                    const data = document.getElementById("data").value;
+                    const especialidade = document.getElementById("especialidade").value;
+                    const hora = document.getElementById("hora").value;
+                    const profissional = document.getElementById("profissional").value;
+                    const local = document.getElementById("local").value;
+
+                    if (!data || !especialidade || !hora || !profissional || !local) {
+                        msg.textContent = "⚠️ Preencha todos os campos obrigatórios.";
+                        msg.style.display = "block";
+                        msg.style.background = "#f8d7da";
+                        msg.style.color = "#842029";
+                        msg.style.border = "1px solid #f5c2c7";
+                        return;
+                    }
+
+                    // sucesso
+                    msg.textContent = "✅ Teleconsulta agendada com sucesso!";
+                    msg.style.display = "block";
+                    msg.style.background = "#e7f3ff";
+                    msg.style.color = "#084298";
+                    msg.style.border = "1px solid #b6d4fe";
+                });
+
+                // BTN "Cancelar"
+                const cancelarBtns = document.querySelectorAll(".cancelar");
+
+                cancelarBtns.forEach(btn => {
+                    btn.addEventListener("click", function () {
+                        // pega a caixa pai
+                        const caixa = this.closest(".caixa");
+                        const msg = caixa.querySelector(".msg-cancelado");
+
+                        // mostra a mensagem
+                        msg.textContent = "❌ Teleconsulta cancelada com sucesso!";
+                        msg.style.display = "block";
+                        msg.style.background = "#f8d7da";   // fundo vermelho claro
+                        msg.style.color = "#842029";        // texto vermelho escuro
+                        msg.style.border = "1px solid #f5c2c7";
+                        msg.style.padding = "10px";
+                        msg.style.marginTop = "10px";
+                        msg.style.borderRadius = "6px";
+
+
+                        //  esconder a mensagem depois de 3 segundos
+                        setTimeout(() => {
+                            msg.style.display = "none";
+                        }, 3000);
+                    });
+                });
+            </script>

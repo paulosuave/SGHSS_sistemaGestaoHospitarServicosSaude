@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>adm_cadastros_editar2</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <!-- Coluna esquerda -->
+        <div class="menu_esquerdo">
+            <h2>VIDA PLUS</h2>
+
+            <div class="usuario-logado">
+                <span class="icone"></span>
+                <h4>ADMINISTRADOR </h4>
+                <h4>HOSPITALAR LOGADO</h4>
+            </div>
+
+            <nav class="menu-botoes">
+                <a href="adm_cadastros.html" style="color:red; background: white;" class="btn1">Cadastros</a>
+                <a href="adm_relatorios.html" class="btn1">Relatórios</a>
+                <a href="adm_leitos.html" class="btn1">Leitos</a>
+                <a href="adm_suprimentos.html" class="btn1">Suprimentos</a>
+        </div>
+        <div class="form-container">
+            <div class="form-box">
+                <h2>Atualizar Cadastro </h2>
+
+                <form id="cadastroForm">
+                    <label for="nome">Nome Completo</label>
+                    <input type="text" id="nome" name="nome" placeholder="Pedro Costa" required minlength="3">
+
+                    <label for="nome">Número de Cadastro</label>
+                    <input type="text" id="nprontuario" name="nprontuario" placeholder="00078925" required
+                        minlength="3">
+
+                    <label for="dt_nascimento">Data Nascimento</label>
+                    <input type="date" id="dt_nascimento" name="dt_nascimento" required>
+
+                    <label for="telefone">Telefone</label>
+                    <input type="text" id="telefone" name="telefone" placeholder="27 999958968" required>
+
+                    <label for="escolaridade">Especialidade</label>
+                    <input type="text" id="escolaridade" name="escolaridade" placeholder="Clínico Geral" required>
+                    <br><br>
+                    <label for="mensagem">Informações Gerais</label>
+                    <textarea id="mensagem" name="mensagem" placeholder="" required></textarea>
+                    <br><br>
+                    <div class="form-actions">
+                        <a href="adm_cadastros_editar.html" class="btn">Voltar</a>
+                        <button type="submit" class="btn">Confirmar</button>
+                    </div>
+                </form>
+
+                <!-- Mensagem Confirmação -->
+                <p id="mensagemConfirmacao" style="color: blue; display: none; margin-top: 15px;">
+                    ✅ Cadastro Atualizado com sucesso!
+                </p>
+            </div>
+        </div>
+
+        </form>
+    </div>
+    </div>
+
+    </div>
+
+    <script>
+        document.getElementById("cadastroForm").addEventListener("submit", function (event) {
+            event.preventDefault(); // impede envio real do form
+            if (this.checkValidity()) { // só mostra se estiver tudo válido
+                document.getElementById("mensagemConfirmacao").style.display = "block";
+            }
+        });
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>usuario_historico</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <!-- Coluna esquerda -->
+        <div class="menu_esquerdo">
+            <h2>VIDA PLUS</h2>
+
+            <div class="usuario-logado">
+                <span class="icone"></span>
+                <span>USUÁRIO LOGADO</span>
+            </div>
+
+            <nav class="menu-botoes">
+                <a href="usuario_agenda.html" class="btn1">Minha Agenda</a>
+                <a href="#" style="color:red; background: white;" class="btn1">Histórico Clínico</a>
+                <a href="usuario_exames.html" class="btn1">Meus Exames</a>
+                <a href="usuario_prescricoes.html" class="btn1">Prescrições</a>
+                <a href="usuario_teleconsulta.html" class="btn1">Tele consulta</a>
+            </nav>
+        </div>
+
+        <!-- Coluna direita -->
+        <div class="conteudo">
+            <!-- Título principal -->
+            <h2 class="titulo-principal">Histórico Clínico</h2>
+
+            <h3>Informações Gerais</h3>
+            <div class="InfGerais">
+                <div class="infoGerais">
+                    <h4> Nome: João Silva</h4>
+                    <h4>Idade: 60 anos</h4>
+                    <h4>Matrícula: 08910</h4>
+                    <h4>Acompanhatente cadastradado: Sim</h4>
+                    <h4>Ultima Internação: 10/09/2025</h4>
+                    <h4>Alta Médica:20/10/2025</h4>
+                    <h4>Tipo Sanguineo O+</h4>
+                    <h4>Condição Crônica: Hipertensão arterial<h4>
+                            <h4>Medicamento Atual: Losartana 50mg</h4>
+
+                </div>
+            </div>
+            <!-- Seção Consultas Marcadas -->
+            <h3>Consultas Marcadas</h3>
+            <div class="caixas">
+                <div class="caixa">
+                    <p><strong><img src="img/med.png"
+                                style="width:26px; height:20px; vertical-align:middle; margin-right:2px;"> Dra. Ana
+                            Costa</strong></p>
+                    <p>Clínico Geral - 15/11/2025</p>
+                    <div class="acoes">
+                        <button class="cancelar">Cancelar</button>
+                    </div>
+                    <p class="msg-cancelado" style="display:none;"></p>
+                </div>
+
+                <div class="caixa">
+                    <p><strong><img src="img/med.png"
+                                style="width:26px; height:20px; vertical-align:middle; margin-right:2px;">Dr. Agusto
+                            Fernandes </strong></p>
+                    <p>Clínico - 20/12/2025</p>
+                    <div class="acoes">
+                        <button class="cancelar">Cancelar</button>
+                    </div>
+                    <p class="msg-cancelado" style="display:none;"></p>
+                </div>
+
+                <div class="caixa">
+                    <p><strong><img src="img/med.png"
+                                style="width:26px; height:20px; vertical-align:middle; margin-right:2px;">Dr. Carlos
+                            Mendes (Teleconsulta)</strong></p>
+                    <p>Cardiologista - 20/12/2025</p>
+                    <div class="acoes">
+                        <button class="cancelar">Cancelar</button>
+                    </div>
+                    <p class="msg-cancelado" style="display:none;"></p>
+                </div>
+
+            </div>
+            <div class="ver-mais-container">
+                <a href="#" class="ver-mais">Ver mais</a>
+            </div>
+            <!-- Seção Consultas Realizadas -->
+            <h3>Consultas Realizadas</h3>
+            <div class="caixas">
+                <div class="caixa">
+                    <p><strong><img src="img/med.png"
+                                style="width:26px; height:20px; vertical-align:middle; margin-right:2px;">Dr. Paulo
+                            Germano</strong></p>
+                    <p>Oftalmologia - 10/02/2025</p>
+                    <div class="acoes">
+                    </div>
+                </div>
+
+                <div class="caixa">
+                    <p><strong><img src="img/med.png"
+                                style="width:26px; height:20px; vertical-align:middle; margin-right:2px;"> Dr. Agusto
+                            Fernandes </strong></p>
+                    <p>Clinico - 05/04/2025</p>
+                    <div class="acoes">
+                    </div>
+                </div>
+
+                <div class="caixa">
+                    <p><strong><img src="img/med.png"
+                                style="width:26px; height:20px; vertical-align:middle; margin-right:2px;">Dr. Carlos
+                            Mendes (Teleconsulta)</strong></p>
+                    <p>Cardiologista - 05/06/2025</p>
+                    <div class="acoes">
+                    </div>
+                </div>
+
+            </div>
+            <div class="ver-mais-container">
+                <a href="#" class="ver-mais">Ver mais</a>
+            </div>
+            <br>
+            <div class="perfil-buttons">
+                <a href="index.html" id="voltar" class="btn">Voltar</a>
+            </div>
+
+        </div>
+
+</body>
+<script>
+    // BTN "Cancelar"
+    const cancelarBtns = document.querySelectorAll(".cancelar");
+
+    cancelarBtns.forEach(btn => {
+        btn.addEventListener("click", function () {
+            // pega a caixa pai
+            const caixa = this.closest(".caixa");
+            const msg = caixa.querySelector(".msg-cancelado");
+
+            // mostra a mensagem
+            msg.textContent = "❌ Consulta cancelada com sucesso!";
+            msg.style.display = "block";
+            msg.style.background = "#f8d7da";   // fundo vermelho claro
+            msg.style.color = "#842029";        // texto vermelho escuro
+            msg.style.border = "1px solid #f5c2c7";
+            msg.style.padding = "10px";
+            msg.style.marginTop = "10px";
+            msg.style.borderRadius = "6px";
+
+
+            // (opcional) esconder a mensagem depois de 3 segundos
+            setTimeout(() => {
+                msg.style.display = "none";
+            }, 3000);
+        });
+    });
+
+</script>
+
+</html>

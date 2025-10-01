@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>index</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Coluna esquerda -->
+        <div class="sidebar">
+            <h1>VIDA PLUS</h1>
+            <p>Sistema de Gestão<br>Hospitalar e de Serviços<br>de Saúde</p>
+            <a href="./usuario_cadastro.html">Primeiro acesso</a>
+
+        </div>
+
+        <!-- Coluna formulario -->
+        <div class="form-container">
+            <div class="form-box">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Digite seu Email" required>
+
+                <label for="password">Password</label>
+                <div class="password-container">
+                    <input type="password" id="password" placeholder="Digite a Senha" required minlength="6">
+                </div>
+
+                <br>
+                <label for="perfil">Selecione o Perfil</label>
+                <select id="perfil" name="perfil" required>
+                    <option value="">-- Selecione --</option>
+                    <option value="paciente">Paciente</option>
+                    <option value="profissional">Profissional de Saúde</option>
+                    <option value="admin">Administrador</option>
+                </select>
+
+                <div class="perfil-buttons">
+                    <a href="#" id="entrar" class="btn">Entrar</a>
+                </div>
+
+                <!-- Mensagem de erro -->
+                <p id="erroMsg" style="color: red; display: none; margin-top: 10px;"></p>
+            </div>
+        </div>
+
+        <script>
+            const button = document.getElementById('entrar');
+            const select = document.getElementById('perfil');
+            const email = document.getElementById('email');
+            const password = document.getElementById('password');
+            const erroMsg = document.getElementById('erroMsg');
+
+            button.addEventListener('click', (event) => {
+                event.preventDefault(); // impede redirecionamento automático
+
+                // validações simples
+                if (!email.checkValidity()) {
+                    erroMsg.textContent = "⚠ Informe um email válido.";
+                    erroMsg.style.display = "block";
+                    return;
+                }
+
+                if (password.value.trim().length < 8) {
+                    erroMsg.textContent = "⚠ A senha deve ter pelo menos 8 caracteres.";
+                    erroMsg.style.display = "block";
+                    return;
+                }
+
+                if (select.value === "") {
+                    erroMsg.textContent = "⚠ Selecione um perfil.";
+                    erroMsg.style.display = "block";
+                    return;
+                }
+
+                // se tudo ok, esconde mensagem e segue para o perfil
+                erroMsg.style.display = "none";
+
+                const perfil = select.value;
+                if (perfil === 'paciente') {
+                    window.location.href = 'usuario_agenda.html';
+                } else if (perfil === 'profissional') {
+                    window.location.href = 'profissional_agenda.html';
+                } else if (perfil === 'admin') {
+                    window.location.href = 'adm_cadastros.html';
+                }
+            });
+        </script>
+
+
+
+    </div>
+
+
+</body>
+
+</html>
