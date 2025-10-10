@@ -851,3 +851,59 @@ textarea {
     background: #007bff;
     color: white;
 }
+
+/* RESPONSIVIDADE DE TELA */
+
+@media (max-width: 768px) {
+    
+    /* 1. CONTAINER principal: Muda para empilhar os elementos */
+    .container {
+        
+        /* Geralmente, basta definir a direção da flexbox para coluna */
+        flex-direction: column;
+        height: auto; /* Permite que o conteúdo defina a altura */
+    }
+
+    /* 2. SIDEBAR (Coluna Esquerda): Esconde ou ajusta para o topo */
+    .sidebar {
+        /* Para telas de login, é comum ocultar a sidebar ou colocá-la no topo */
+        width: 100%;
+        min-height: 100px; /* Altura mínima para mostrar o título */
+        padding: 20px;
+        text-align: center;
+        /* Se a cor de fundo for diferente do form, ajuste aqui */
+        /* background-color: #333; */ 
+    }
+    
+    .sidebar h1, .sidebar p {
+        text-align: center;
+        margin: 5px 0;
+    }
+
+    /* 3. FORM CONTAINER (Coluna Formulário): Ocupa 100% e ajusta margens */
+    .form-container {
+        width: 100%;
+        margin-top: 0;
+        padding: 20px; /* Garante algum respiro nas laterais */
+    }
+    
+    .form-box {
+        /* Ajusta a largura máxima do formulário para que não fique gigante em tablets */
+        max-width: 100%;
+        padding: 20px;
+        margin: 0 auto; /* Centraliza a caixa do formulário */
+    }
+    
+   
+}
+
+/* Ajuste adicional para telas de celular */
+@media (max-width: 480px) {
+    .sidebar {
+        padding: 15px 10px;
+    }
+    .sidebar p {
+        font-size: 0.9em;
+    }
+}
+
